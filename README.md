@@ -62,3 +62,4 @@ Turn on the character grid before you draw anything. It is the one setting that 
 Monodraw Pro is a commercial ASCII and text art editor for Windows. Monodraw is a trademark of its respective owner. All product names and logos belong to their registered holders.
 
 <!-- m:7a2fa0a182 -->
+
